@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="mvFlow — desenvolvimento web, sistemas personalizados, dados, automações e suporte em TI em Palmas-TO."
+    />
+    <title>mvFlow — Soluções tecnológicas sob medida</title>
+    <link rel="icon" type="image/png" href="assets/logo-mvflow-icon.png" />
+    <link rel="apple-touch-icon" href="assets/logo-mvflow-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header" id="topo">
+      <div class="container header-inner">
+        <a class="logo" href="#topo" aria-label="mvFlow — início">
+          <img class="logo-img" src="assets/logo-mvflow-icon.png" alt="" width="40" height="40" />
+          <span class="logo-text">mvFlow</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Abrir menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Principal">
+          <a href="#inicio">Início</a>
+          <a href="#servicos">Serviços</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#como-funciona">Processo</a>
+          <a href="#contato">Contato</a>
+          <a class="btn btn-primary nav-cta" href="#contato">Solicitar orçamento</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="hero-bg" aria-hidden="true">
+          <div class="hero-orb hero-orb-a"></div>
+          <div class="hero-orb hero-orb-b"></div>
+          <div class="hero-mesh"></div>
+          <img class="hero-logo-bg" src="assets/logo-mvflow-transparent.png" alt="" />
+        </div>
+
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <p class="brand-signal reveal">
+              <span class="brand-name">mvFlow</span>
+              <span class="brand-loc">Palmas · TO</span>
+            </p>
+            <h1 class="reveal reveal-delay-1">
+              Sistemas e automações sob medida para o seu negócio.
+            </h1>
+            <p class="hero-lead reveal reveal-delay-2">
+              Desenvolvimento web, dados, integrações e suporte em TI —
+              do diagnóstico à implantação.
+            </p>
+            <div class="hero-actions reveal reveal-delay-3">
+              <a class="btn btn-primary btn-lg" href="#contato">
+                Solicitar orçamento
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a class="btn btn-ghost btn-lg" href="#projetos">Ver projetos</a>
+            </div>
+          </div>
+
+          <aside class="hero-panel reveal reveal-delay-2" aria-hidden="true">
+            <div class="terminal">
+              <div class="terminal-bar">
+                <span></span><span></span><span></span>
+                <em>solucao.py</em>
+              </div>
+              <pre class="terminal-body"><code><span class="tok-kw">class</span> <span class="tok-fn">Solucao</span>:
+  <span class="tok-kw">def</span> <span class="tok-fn">resolver</span>(self, problema):
+    plano = <span class="tok-fn">analisar</span>(problema)
+    <span class="tok-kw">return</span> <span class="tok-fn">entregar</span>(plano)
+
+<span class="tok-cmt"># qualidade · desempenho · resultado</span>
+<span class="cursor-blink">|</span></code></pre>
+            </div>
+            <div class="hero-chips">
+              <span>Java</span>
+              <span>Python</span>
+              <span>React</span>
+              <span>Power BI</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="proof" aria-label="Prova social">
+        <div class="container proof-inner reveal">
+          <p class="proof-text">
+            Empresas e profissionais que precisam de tecnologia
+            <em>confiam em soluções sob medida.</em>
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="servicos">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow">Serviços</p>
+            <h2>Como posso ajudar você?</h2>
+            <p class="section-lead">
+              Quatro frentes, um profissional. Você conta o problema —
+              eu proponho e construo o caminho.
+            </p>
+          </header>
+
+          <div class="services-list">
+            <article class="service reveal">
+              <span class="service-index">01</span>
+              <div class="service-body">
+                <h3>Desenvolvimento Web</h3>
+                <p>
+                  Landing pages, sites institucionais, sistemas web e painéis
+                  administrativos com foco em clareza e desempenho.
+                </p>
+                <ul>
+                  <li>Sites e landings</li>
+                  <li>Sistemas web</li>
+                  <li>Painéis admin</li>
+                  <li>Integrações</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="service reveal">
+              <span class="service-index">02</span>
+              <div class="service-body">
+                <h3>Soluções sob medida</h3>
+                <p>
+                  Automações, APIs, scripts e sistemas personalizados para
+                  eliminar retrabalho e conectar ferramentas.
+                </p>
+                <ul>
+                  <li>Automações</li>
+                  <li>APIs e integrações</li>
+                  <li>Sistemas custom</li>
+                  <li>Chatbots</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="service reveal">
+              <span class="service-index">03</span>
+              <div class="service-body">
+                <h3>Análise de Dados</h3>
+                <p>
+                  Dashboards, indicadores e relatórios que transformam dados
+                  em decisão — Power BI e Python.
+                </p>
+                <ul>
+                  <li>Dashboards</li>
+                  <li>Power BI</li>
+                  <li>Indicadores</li>
+                  <li>Relatórios</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="service reveal">
+              <span class="service-index">04</span>
+              <div class="service-body">
+                <h3>TI &amp; Consultoria</h3>
+                <p>
+                  Manutenção, infraestrutura, cloud e planejamento — suporte
+                  técnico com visão de negócio.
+                </p>
+                <ul>
+                  <li>Manutenção</li>
+                  <li>Backup e recovery</li>
+                  <li>Redes e servidores</li>
+                  <li>Segurança</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-approach" id="diferencial">
+        <div class="container diferencial-grid">
+          <div class="diferencial-copy reveal">
+            <p class="eyebrow">Abordagem</p>
+            <h2>Mais do que um desenvolvedor.</h2>
+            <p>
+              Cada empresa tem um desafio diferente. Meu trabalho é entender
+              o problema, propor a melhor solução e entregá-la com foco em
+              qualidade, desempenho e resultado.
+            </p>
+            <p class="diferencial-tagline">
+              Desenvolvimento, automação, dados, infraestrutura e suporte —
+              em um único profissional.
+            </p>
+          </div>
+          <ul class="diferencial-list reveal">
+            <li><span>01</span> Desenvolvimento</li>
+            <li><span>02</span> Automação</li>
+            <li><span>03</span> Dados</li>
+            <li><span>04</span> Infraestrutura</li>
+            <li><span>05</span> Suporte</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="tecnologias">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow">Stack</p>
+            <h2>Tecnologias que uso no dia a dia</h2>
+            <p class="section-lead">
+              Escolho a ferramenta certa para o problema — não o contrário.
+            </p>
+          </header>
+
+          <ul class="tech-grid reveal">
+            <li>Java</li>
+            <li>Spring Boot</li>
+            <li>Python</li>
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>Node</li>
+            <li>SQL</li>
+            <li>PostgreSQL</li>
+            <li>Power BI</li>
+            <li>Docker</li>
+            <li>Git</li>
+            <li>n8n</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section-projects" id="projetos">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow">Portfólio</p>
+            <h2>Projetos selecionados</h2>
+            <p class="section-lead">
+              Sistemas e soluções para problemas reais — do back-office ao
+              atendimento.
+            </p>
+          </header>
+
+          <div class="projects-grid">
+            <a
+              class="project reveal"
+              href="https://github.com/marcosvrca/sistema_de_chamados"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="project-visual" data-tone="blue">
+                <div class="mock-window">
+                  <div class="mock-chrome"><i></i><i></i><i></i><span>chamados.app</span></div>
+                  <div class="mock-ui mock-tickets">
+                    <div class="mock-sidebar"></div>
+                    <div class="mock-main">
+                      <div class="mock-row"></div>
+                      <div class="mock-row is-active"></div>
+                      <div class="mock-row"></div>
+                      <div class="mock-bars">
+                        <span style="--h: 45%"></span>
+                        <span style="--h: 72%"></span>
+                        <span style="--h: 58%"></span>
+                        <span style="--h: 88%"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-meta">
+                <div class="project-top">
+                  <h3>Sistema de Chamados</h3>
+                  <span class="project-stack">TypeScript</span>
+                </div>
+                <p>Gestão de solicitações e fluxo de atendimento.</p>
+              </div>
+            </a>
+
+            <a
+              class="project reveal"
+              href="https://github.com/marcosvrca/pagina_pagamentos"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="project-visual" data-tone="green">
+                <div class="mock-window">
+                  <div class="mock-chrome"><i></i><i></i><i></i><span>checkout</span></div>
+                  <div class="mock-ui mock-pay">
+                    <div class="mock-card-ui">
+                      <div class="mock-chip"></div>
+                      <div class="mock-lines"><b></b><b></b></div>
+                    </div>
+                    <div class="mock-form">
+                      <span></span><span></span><span class="is-btn"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-meta">
+                <div class="project-top">
+                  <h3>Página de Pagamentos</h3>
+                  <span class="project-stack">TypeScript</span>
+                </div>
+                <p>Fluxo de pagamento com interface moderna.</p>
+              </div>
+            </a>
+
+            <a
+              class="project reveal"
+              href="https://github.com/marcosvrca/gustavo_arquiteto"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="project-visual" data-tone="stone">
+                <div class="mock-window">
+                  <div class="mock-chrome"><i></i><i></i><i></i><span>arquitetura</span></div>
+                  <div class="mock-ui mock-arch">
+                    <div class="mock-hero-block"></div>
+                    <div class="mock-cols"><span></span><span></span><span></span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-meta">
+                <div class="project-top">
+                  <h3>Site — Gustavo Arquiteto</h3>
+                  <span class="project-stack">HTML + CSS</span>
+                </div>
+                <p>Presença digital para profissional de arquitetura.</p>
+              </div>
+            </a>
+
+            <a
+              class="project reveal"
+              href="https://github.com/marcosvrca/carrinho_compras"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <div class="project-visual" data-tone="ink">
+                <div class="mock-window">
+                  <div class="mock-chrome"><i></i><i></i><i></i><span>cart.java</span></div>
+                  <div class="mock-ui mock-cart">
+                    <div class="mock-item"><span></span><b></b></div>
+                    <div class="mock-item"><span></span><b></b></div>
+                    <div class="mock-total"><em></em><strong></strong></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-meta">
+                <div class="project-top">
+                  <h3>Carrinho de Compras</h3>
+                  <span class="project-stack">Java</span>
+                </div>
+                <p>Lógica de e-commerce e manipulação de pedidos.</p>
+              </div>
+            </a>
+          </div>
+
+          <div class="section-cta reveal">
+            <a
+              class="btn btn-ghost"
+              href="https://github.com/marcosvrca"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver todos no GitHub
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="como-funciona">
+        <div class="container">
+          <header class="section-header reveal">
+            <p class="eyebrow">Processo</p>
+            <h2>Como funciona</h2>
+            <p class="section-lead">Do primeiro contato à entrega — sem mistério.</p>
+          </header>
+
+          <ol class="steps">
+            <li class="reveal">
+              <span class="step-num">01</span>
+              <h3>Contato</h3>
+              <p>Você me chama e conta o cenário atual.</p>
+            </li>
+            <li class="reveal">
+              <span class="step-num">02</span>
+              <h3>Conversa</h3>
+              <p>Alinhamos necessidade, prazo e prioridade.</p>
+            </li>
+            <li class="reveal">
+              <span class="step-num">03</span>
+              <h3>Planejamento</h3>
+              <p>Defino escopo, stack e caminho de entrega.</p>
+            </li>
+            <li class="reveal">
+              <span class="step-num">04</span>
+              <h3>Desenvolvimento</h3>
+              <p>Construo a solução com ciclos curtos de validação.</p>
+            </li>
+            <li class="reveal">
+              <span class="step-num">05</span>
+              <h3>Implantação</h3>
+              <p>Subo em produção e sigo no suporte inicial.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section section-faq" id="faq">
+        <div class="container faq-layout">
+          <header class="section-header reveal">
+            <p class="eyebrow">FAQ</p>
+            <h2>Perguntas frequentes</h2>
+            <p class="section-lead">
+              Respostas diretas antes do primeiro contato.
+            </p>
+          </header>
+
+          <div class="faq-list">
+            <details class="faq-item reveal" open>
+              <summary>Quais serviços você oferece?</summary>
+              <p>
+                Desenvolvimento web, sistemas personalizados, automações,
+                análise de dados (Power BI / Python), consultoria em TI e
+                manutenção de equipamentos.
+              </p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Quanto custa um sistema?</summary>
+              <p>
+                Depende do escopo, integrações e prazo. Após uma conversa
+                rápida, envio uma proposta clara com valores e entregas.
+              </p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Você faz manutenção de computadores?</summary>
+              <p>
+                Sim — formatação, upgrade (SSD/memória), limpeza, backup e
+                recuperação, além de suporte a infraestrutura básica.
+              </p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Você atende empresas?</summary>
+              <p>
+                Sim. Trabalho com empresas e profissionais que precisam de
+                tecnologia aplicada a problemas reais do dia a dia.
+              </p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Você trabalha remotamente?</summary>
+              <p>
+                Sim. Atendo remotamente e também de forma presencial em
+                Palmas-TO, conforme a demanda.
+              </p>
+            </details>
+            <details class="faq-item reveal">
+              <summary>Quanto tempo leva?</summary>
+              <p>
+                Landings e sites menores levam dias; sistemas e dashboards
+                costumam levar semanas. O prazo entra na proposta.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-final" id="contato">
+        <div class="cta-glow" aria-hidden="true"></div>
+        <div class="container cta-inner reveal">
+          <p class="eyebrow eyebrow-light">Próximo passo</p>
+          <h2>Vamos transformar sua ideia em realidade?</h2>
+          <p>
+            Precisa de um sistema, automação, dashboard, site ou suporte em
+            TI? Vamos conversar.
+          </p>
+          <div class="cta-actions">
+            <a
+              class="btn btn-primary btn-lg"
+              href="https://wa.me/5563991120229?text=Ol%C3%A1%20Marcos!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Solicitar orçamento
+            </a>
+            <a class="btn btn-ghost-light btn-lg" href="mailto:marcosviniciusrdca2@gmail.com"
+              >Enviar e-mail</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="logo" href="#topo" aria-label="mvFlow — início">
+            <img class="logo-img" src="assets/logo-mvflow-icon.png" alt="" width="40" height="40" />
+            <span class="logo-text">mvFlow</span>
+          </a>
+          <p>
+            Desenvolvedor · Palmas-TO.<br />
+            Tecnologia sob medida para problemas reais.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <p class="footer-label">Navegação</p>
+          <a href="#servicos">Serviços</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#como-funciona">Processo</a>
+          <a href="#faq">FAQ</a>
+        </div>
+
+        <div class="footer-links">
+          <p class="footer-label">Contato</p>
+          <a href="https://wa.me/5563991120229" target="_blank" rel="noopener noreferrer"
+            >WhatsApp (63) 99112-0229</a
+          >
+          <a href="mailto:marcosviniciusrdca2@gmail.com">marcosviniciusrdca2@gmail.com</a>
+          <a href="tel:+5563991120229">(63) 99112-0229</a>
+        </div>
+
+        <div class="footer-links">
+          <p class="footer-label">Redes</p>
+          <a href="https://github.com/marcosvrca" target="_blank" rel="noopener noreferrer"
+            >GitHub</a
+          >
+          <a
+            href="https://www.linkedin.com/in/marcos-vinicius-ribeiro-de-carvalho-araujo-092b691b7/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >LinkedIn</a
+          >
+          <a
+            href="https://instagram.com/mvflo.w"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Instagram</a
+          >
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>© <span id="year"></span> mvFlow. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
